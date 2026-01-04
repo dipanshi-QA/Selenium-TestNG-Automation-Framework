@@ -56,5 +56,5 @@ https://the-internet.herokuapp.com/login
 - Easily extendable for cross-browser and reporting support
 
 ## Author
-Dipanshi Panwar  
+Dipanshi  
 QA Engineer | Manual & Automation Testing
